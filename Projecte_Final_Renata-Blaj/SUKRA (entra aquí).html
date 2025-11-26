@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUKRA</title>
+  <link rel="stylesheet" href="sukra.css">
+</head>
+
+<body>
+<div id="principi"><a href="#principi"></a></div>
+  <!-- Capçalera amb títol i menú, queda fixa quan baixes, títol a l'esquerra i links a la dreta -->
+  <div class="lodedalt">
+    <h1>Sukra</h1>  <!--Títol de la web -->
+    <!-- Menú amb enllaços a les seccions, espai entre ells-->
+    <div class="menu">
+      <a href="#sobre-mi">Sobre Sukra i jo</a> <!-- quan cliques vas a sobre mi -->
+      <a href="#productes">Productes</a> <!-- quan cliques vas a productes -->
+      <a href="#serveis">Creacions</a> <!-- quan cliques vas a creacions que abans eren serveis per això hi diu serveis -->
+      <a href="#contacte">Contacte</a> <!-- quan cliques vas a contacte -->
+    </div>
+  </div>
+
+  <!-- Banner amb foto de fons, text al mig, botó que porta a productes, etiqueta enganxada amb black friday -->
+  <div class="banner">
+    <div class="banner-text">
+      <h2>Sukra</h2>
+      <p>Dolços fets a mà amb cura i ingredients de qualitat</p>
+      <br>
+      <a href="#productes" class="boto">Veure productes</a>
+    </div>
+
+    <!-- Etiqueta amb oferta que queda sobre el banner, a la cantonada superior -->
+    <div class="etiqueta">Oferta de Black Friday!</div>
+  </div>
+
+  <!-- Sobre mi amb foto a l'esquerra i text a la dreta, explico qui sóc i què faig, tot en una graella -->
+  <div id="sobre-mi" class="contenidor">
+    <h2>Sobre Sukra i jo</h2>
+
+    <div class="grid-sobremi">
+      <img src="imatges/Diseño sin título (14).png" alt="Foto pastissera" class="foto"> <!-- foto del logo -->
+
+      <div>
+        <p>Em dic Renata Blaj i sóc una jove pastissera apassionada per la reposteria, elaboro dolços variats com pastissos galetes cupcakes i bolleria</p>
+        <p>Tots els productes són 100% artesanals i fets amb dedicació, faig que cada dolç sigui especial. Estem ubicats al Carrer dels Castanyers, 13, 25210 Guissona, Lleida. Obrim cada dia de <b>8h a 13h i de 17h a 21h</b>. No tanquem els caps de setmana per si tanquem dimarts.</p>
+        <p>Vaig crear l'obrador per poder compartir les meves creacions amb tots vosaltres i que gaudiu dels resultats igual que gaudeixo jo el procés.</p>
+      </div>
+    </div>
+  </div>
+  <!-- Productes en una grid, cada producte és una foto que cliques i porta a pàgina amb més informació, fotos rodones i noms sota -->
+  <div id="productes" class="contenidor">
+    <h2>Els nostres productes</h2>
+    <p>Clica sobre qualsevol producte per veure tots el tipus que elaborem a l'obrador.</p>
+
+    <div class="grid-productes">
+      <div class="producte">
+        <a href="pastissos.html">
+          <img src="imatges/pastis.jpg" alt="Pastissos">
+          <p>Pastissos</p>
+        </a>
+      </div>
+
+      <div class="producte">
+        <a href="galetes.html">
+          <img src="imatges/galeta.jpg" alt="Galetes">
+          <p>Galetes</p>
+        </a>
+      </div>
+
+      <div class="producte">
+        <a href="cupcakes.html">
+          <img src="imatges/cupcakes.webp" alt="Cupcakes">
+          <p>Cupcakes</p>
+        </a>
+      </div>
+
+      <div class="producte">
+        <a href="bolleria.html">
+          <img src="imatges/bolleria.webp" alt="Bolleria">
+          <p>Bolleria</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Taula amb informació de preus i prductes -->
+  <div class="contenidor">
+    <h2>Informació general</h2>
+
+    <table>
+      <tr>
+        <th>Tipus de producte</th>
+        <th>Preus</th>
+      </tr>
+      <tr>
+        <td>Pastissos</td>
+        <td>20-30€/kg</td>
+      </tr>
+      <tr>
+        <td>Galetes</td>
+        <td>1,5-4€</td>
+      </tr>
+      <tr>
+        <td>Cupcakes</td>
+        <td>1,5-3€</td>
+      </tr>
+      <tr>
+        <td>Bolleria</td>
+        <td>0,5-4€</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Serveis en caixes, expliquen què faig, si no hi caben baixen a la fila següent -->
+  <div id="serveis" class="contenidor">
+    <h2>Serveis</h2>
+
+    <div class="flex-serveis">
+      <div class="card">
+        <h3>Encàrrecs personalitzats</h3>
+        <p>Pastissos per aniversaris casaments i altres esdeveniments</p>
+      </div>
+
+      <div class="card">
+        <h3>Directe de l'obrador</h3>
+        <p>Tria entre les més de 50 peces que fem cada dia</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vídeo on es veu com treballem, està fet amb ia -->
+  <div class="contenidor">
+    <h2>Creacions</h2>
+    <video width="30%" controls>
+      <source src="imatges/video.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- Contacte amb xarxes socials, enllaços oberts en una pestanya nova -->
+  <div id="contacte" class="contenidor">
+    <h2>Contacte</h2>
+    <ul>
+      <li><a href="https://www.instagram.com"> <img src="imatges/insta.webp" alt="Bolleria" width="40px" height="40px"></li>
+      <li><a href="https://www.facebook.com" ><img src="imatges/facebook.png" alt="Bolleria" width="40px" height="40px"></a></li>
+    </ul>
+  </div>
+
+  <!-- Peu de pàgina amb nom de la pastisseria i enllaç per tornar a l'inici -->
+  <div class="peupagina">
+    <p>Sukra</p>
+    <a href="#principi">Torna a l'inici</a>
+  </div>
+
+</body>
+</html>

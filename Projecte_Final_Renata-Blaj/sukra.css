@@ -1,0 +1,140 @@
+/* Cos de la pàgina */
+body {
+  margin: 0; /* trec marges */
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+  background-color: #f8f5f2;
+  color: #2c2c2c; 
+}
+
+/* Capçalera de dalt, títol i menú fixes quan baixes */
+.lodedalt {
+  position: sticky; /* queda enganxada quan baixes la pàgina */
+  top: 0;
+  background-color: #ece2d0; /* color de fons */
+  padding: 10px 20px;
+  display: flex; /* per posar títol a un costat i menú a l'altre */
+  justify-content: space-between; /* separa els elements als costats */
+  z-index: 10;
+  align-items: center; 
+}
+
+/* Menú amb els enllaços */
+.menu a {
+  margin-left: 20px; /* espai entre els enllaços */
+  color: #3e3e3e;
+  font-weight: bold; /* negreta */
+}
+
+/* És el banner que és la foto gran de fons, la dels pastissets i text al mig */
+.banner {
+  background-image: url(imatges/banner.png);
+  background-size: cover; /* cobreix tot l'espai */
+  background-position: center; 
+  padding: 120px 20px; /* espai a dalt i a baix perquè no quedi petit */
+  text-align: center; /* text centrat */
+  color: rgb(0, 0, 0); 
+  position: relative; /* necessari per posar coses a sobre amb absolute, per lo del black friday */
+}
+
+/* És la etiqueta d eblack friday */
+.etiqueta {
+  position: absolute; /* a partir del relative del banner */
+  top: 20px; /* distància de dalt */
+  right: 20px; /* distància de la dreta */
+  background-color: #8b4513; /* marró fosc */
+  color: white; 
+  padding: 5px 10px;
+  border-radius: 5px; /*cantons rodons*/
+}
+
+/* Botó marró per clicar */
+.boto {
+  background-color: #8b4513; 
+  color: rgb(234, 234, 234); 
+  padding: 10px 20px; 
+  border-radius: 5px;
+}
+
+/*És un contenidor amb tot el contingut */
+.contenidor {
+  max-width: 1000px; /* no deixo que se faci més gran a pantalles grans */
+  margin: auto; 
+  padding: 40px 20px; /* espai a dins */
+}
+
+/* És un grid sobre mi, hi ha la foto a l'esquerra i el text a la dreta */
+.grid-sobremi {
+  display: grid; /* faig fila i columna */
+  grid-template-columns: 1fr 2fr; /* foto petita, text més gran */
+  gap: 20px; /* espai entre foto i text */
+}
+
+/* Foto del logo */
+.foto {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Un altre grid amb productes on hi ha 2 columnes a ordenador i cada producte ocupa un quadradet */
+.grid-productes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* ho he ficat així perquè són 2 columnes iguals */
+  gap: 20px;
+}
+
+/* Imatges i noms dins els productes */
+.producte img {
+  width: 100%; /* ocupa tot */
+  border-radius: 10px; /* cantons rodons*/
+}
+.producte p {
+  text-align: center; /* text centrat sota la foto */
+  font-weight: bold; /* lletra negreta */
+  margin-top: 5px; /* espai petit amb la foto */
+}
+
+/* És una taula amb informació de preus */
+table {
+  width: 100%; /* ocupa tot l'ample */
+  border-collapse: collapse; /* línies juntes */
+}
+td, th {
+  border: 1px solid #c8bfae; /* línies de la taula */
+  padding: 10px; /* espai dins de cada casella */
+}
+
+/* Serveis amb caixes en fila */
+.flex-serveis {
+  display: flex; /* fila de caixes */
+  gap: 20px; /* espai entre caixes */
+  justify-content: center; /* centrades a la pàgina */
+  flex-wrap: wrap; /* si no hi caben, baixen */
+}
+
+/* Caixes blanques dels serveis */
+.card {
+  background-color: white; /* fons blanc */
+  padding: 20px; 
+  border-radius: 10px;
+  width: 250px; 
+  border: 1px solid #e0d6c2; /* borde */
+}
+
+/* Peu de pàgina*/
+.peupagina {
+  background-color: #ece2d0;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Els canvis per mòbil */
+@media (max-width: 768px) {
+
+  .grid-sobremi { grid-template-columns: 1fr; } /* foto i text un sota l'altre */
+  .grid-productes { grid-template-columns: 1fr; } /* productes un sota l'altre */
+  .menu a {
+    margin: 10px; /* més espai entre enllaços */
+    text-align: center; /* centrat */
+  }
+}
+

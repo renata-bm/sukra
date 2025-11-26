@@ -1,0 +1,50 @@
+/*cos de la pàgina */
+body { 
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #fff4f4;
+    padding: 20px;
+}
+/*Títol principal */
+h1 {
+    text-align: center;
+    color: #a83232;
+}
+
+/*Contenidor central on hi va tota la informació */
+.contenidor {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border: 2px solid #e5bcbc;
+    border-radius: 10px;
+}
+
+/*a taula dels pastissos */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+/* estil taula*/
+th, td {
+    border: 1px solid #d9a4a4;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #f3c2c2;
+}
+
+td {
+    background-color: #ffeaea;
+}
+
+/* estil de les imatfes */
+img {
+    width: 150px;
+    height: 120px;
+    border-radius: 10px;
+}
